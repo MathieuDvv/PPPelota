@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PPPelota</title>
+<meta name="description" content="A ball game on the rooftops. Catch the ball, bank it off the walls and hit your opponent. For Windows, by dotStudio.">
+<meta property="og:title" content="PPPelota">
+<meta property="og:description" content="A ball game on the rooftops. Catch the ball, bank it off the walls and hit your opponent. For Windows, by dotStudio.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mathieudvv.github.io/PPPelota/">
+<meta property="og:image" content="https://mathieudvv.github.io/PPPelota/assets/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/anton.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="module" src="assets/ball.js"></script>
+</head>
+<body class="front">
+<h1><img src="assets/logo.png" width="640" height="408" alt="PPPelota"></h1>
+<div class="ring">
+  <canvas class="ball" role="img" aria-label="The game's ball, turning. Drag it to spin it."></canvas>
+  <svg viewBox="-500 -500 1000 1000" role="navigation" aria-label="Pages">
+    <path class="chip" d="M-9-7 8-11 12 3-4 12z" transform="rotate(36) translate(0 -444)"/>
+    <path class="chip" d="M-9-7 8-11 12 3-4 12z" transform="rotate(108) translate(0 -444)"/>
+    <path class="chip" d="M-9-7 8-11 12 3-4 12z" transform="rotate(180) translate(0 -444)"/>
+    <path class="chip" d="M-9-7 8-11 12 3-4 12z" transform="rotate(252) translate(0 -444)"/>
+    <path class="chip" d="M-9-7 8-11 12 3-4 12z" transform="rotate(324) translate(0 -444)"/>
+    <a href="game/" data-page="game" data-power="drive">
+      <path class="touch" d="M-130.4 -426.5A446 446 0 0 1 130.4 -426.5"/>
+      <path id="way-game" fill="none" d="M-239.8 -342.4A418 418 0 0 1 239.8 -342.4"/>
+      <text><textPath href="#way-game" startOffset="50%">The game</textPath></text>
+    </a>
+    <a href="brand/" data-page="brand" data-power="ricochet">
+      <path class="touch" d="M365.3 -255.8A446 446 0 0 1 445.9 -7.8"/>
+      <path id="way-brand" fill="none" d="M251.6 -333.8A418 418 0 0 1 399.7 122.2"/>
+      <text><textPath href="#way-brand" startOffset="50%">Brand kit</textPath></text>
+    </a>
+    <a href="support/" data-page="support" data-power="flow">
+      <path class="touch" d="M356.2 268.4A446 446 0 0 1 145.2 421.7"/>
+      <path id="way-support" fill="none" d="M8.3 473.9A474 474 0 0 0 448.2 154.3"/>
+      <text><textPath href="#way-support" startOffset="50%">Support</textPath></text>
+    </a>
+    <a href="https://github.com/MathieuDvv/PPPelota" data-page="github" data-power="none">
+      <path class="touch" d="M-145.2 421.7A446 446 0 0 1 -356.2 268.4"/>
+      <path id="way-github" fill="none" d="M-448.2 154.3A474 474 0 0 0 -8.3 473.9"/>
+      <text><textPath href="#way-github" startOffset="50%">GitHub</textPath></text>
+    </a>
+    <a href="privacy/" data-page="privacy" data-power="touch">
+      <path class="touch" d="M-445.9 -7.8A446 446 0 0 1 -365.3 -255.8"/>
+      <path id="way-privacy" fill="none" d="M-399.7 122.2A418 418 0 0 1 -251.6 -333.8"/>
+      <text><textPath href="#way-privacy" startOffset="50%">Privacy</textPath></text>
+    </a>
+  </svg>
+</div>
+<p class="say">Catch the ball, bank it off the walls, hit your opponent. It gets faster with every throw.</p>
+<p class="by">A rooftop ball game for Windows, by&nbsp;dotStudio</p>
+</body>
+</html>
